@@ -1,0 +1,4 @@
+RiskSegment,Customers,ActualChurnRate
+Low,590,0.022
+Medium,70,0.257
+High,129,0.806

@@ -1,0 +1,11 @@
+{
+  "model": "Gradient Boosting",
+  "threshold": 0.1,
+  "high_threshold": 0.4,
+  "top20pct_churners_captured": 0.837,
+  "Accuracy": 0.8859,
+  "Precision": 0.6131,
+  "Recall": 0.9037,
+  "F1": 0.7305,
+  "ROC-AUC": 0.9526
+}
